@@ -14,7 +14,7 @@ if __name__ == "__main__":
 
     for method in methods:
         count = collection.count_documents({"method": method})
-        print("\tmethod {}: {}".format(method, count))
+        print("method {}: {}".format(method, count))
 
     status_check = collection.count_documents({
         "method": "GET",
